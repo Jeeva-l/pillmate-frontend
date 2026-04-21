@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-    baseURL: 'https://pillmate-backend-162x.onrender.com',
+    baseURL: 'https://pillmate-backend-162x.onrender.com/api',
     headers: {
         'Content-Type': 'application/json', 
     },
